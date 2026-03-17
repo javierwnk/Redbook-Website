@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="announcement">
+            <p>Free <span class="bold">Express Shipping</span> on orders over $59</p>
+        </div>
+        <div class="logoContainer">
+            <a href="../index.html"><img src="../../assets/logo.png" alt="The Local Bookstore Logo" class="logo"></a>
+            <h1>The Local Bookstore</h1>
+            <div class="searchContainer">
+                <form action="catalogue.html" method="get">
+                    <input type="search" name="search" id="search" placeholder="Search">
+                    <input type="submit" value="Search">
+                </form>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="catalogue.html">Books</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-heading">
+            <div class="breadcrumbs">
+                <p><a href="../index.html">Home</a> /</p>
+            </div>
+            <div class="pageTitle">
+                <h2>Blog</h2>
+            </div>
+        </div>
+
+        <div class="catalogueContent">
+            <div class="filters">
+                <form action="#">
+                    <p class="bold">Sort by</p><br>
+                    <div class="group">
+                        <input type="radio" name="blog" id="new"> <label for="new">Newest</label><br>
+                        <input type="radio" name="blog" id="old"> <label for="old">Oldest</label><br>
+                    </div>
+
+                    <hr>
+                    <br>
+                    <p class="bold">Filters</p>
+                    <p>Category</p>
+                    <div class="group">
+                        <input type="checkbox" name="category" id="events"> <label for="events">Events</label> <br>
+                        <input type="checkbox" name="category" id="reviews"> <label for="reviews">Reviews</label> <br>
+                        <input type="checkbox" name="category" id="recommendations"> <label
+                            for="recommendations">Recommendations</label> <br>
+                        <input type="submit" value="Apply Filters" class="secondaryBtn">
+                    </div>
+                </form>
+            </div>
+            <div class="twoColumnsGrid">
+                <div class="blogCard">
+                    <div class="blogImage">
+                        <img src="../assets/twilight-anniversary.png" alt="Twilight 20th Anniversay Book Cover">
+                    </div>
+                    <div class="blogContent">
+                        <div class="blogInfo">
+                            <h3>Twilight 20th Anniversary</h3>
+                            <p>The book that inspired the global film phenomenon, starring Kristen Stewart and Robert
+                                Pattinson.</p>
+                        </div>
+                        <div class="blogCta">
+                            <a href="post.html" class="primaryBtn">Read More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="blogCard">
+                    <div class="blogImage">
+                        <img src="../assets/classics.webp" alt="Classic Books Collection Image">
+                    </div>
+                    <div class="blogContent">
+                        <div class="blogInfo">
+                            <h3>The Local Classics</h3>
+                            <p>For 146 years we’ve shared stories across generations, but some endure. Introducing
+                                Classics.</p>
+                        </div>
+                        <div class="blogCta">
+                            <a href="post.html" class="primaryBtn">Read More</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="footerLogo">
+            <img src="../../assets/logo.png" alt="The Local Bookstore Logo">
+        </div>
+        <p>24 Queen Street, Brisbane 4000 QLD</p>
+        <p>Opening Hours: Mon-Fri: 9am-6pm - Sat-Sun: 10am-5pm</p>
+    </footer>
+</body>
+
+</html>
